@@ -1,0 +1,17 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "camera.c"
+        "ble_server.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        nvs_flash
+        esp_mm
+        esp_driver_isp
+        esp_driver_cam
+        esp_driver_i2c
+        esp_driver_jpeg
+        esp_hw_support
+        bt
+)
