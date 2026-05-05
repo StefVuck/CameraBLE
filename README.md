@@ -46,7 +46,7 @@ BLE chunk header (little-endian):
 ### 1. Clone (with esp-idf submodule)
 
 ```bash
-git clone --recursive https://github.com/YOUR_USERNAME/cam_ble.git
+git clone --recursive https://github.com/StefVuck/cam_ble.git
 cd cam_ble
 ```
 
